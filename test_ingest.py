@@ -2,7 +2,7 @@
 
 from src.ingest import load_pdf
 
-pages = load_pdf("data/sample.pdf")
+pages = load_pdf("data/AI.pdf")
 
 print(len(pages))
 
