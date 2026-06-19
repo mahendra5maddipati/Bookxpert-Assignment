@@ -1,9 +1,11 @@
-# test_ingest.py
+from src.ingest import load_documents
 
-from src.ingest import load_pdf
+pages = load_documents()
 
-pages = load_pdf("data/AI.pdf")
+print(f"Total Pages Loaded: {len(pages)}")
 
-print(len(pages))
+print("\nFirst Document:")
+print(pages[0]["source"])
 
-print(pages[0]["text"][:500])
+print("\nFirst 200 Characters:")
+print(pages[0]["text"][:200])
